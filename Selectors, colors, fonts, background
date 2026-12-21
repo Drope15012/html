@@ -1,0 +1,16 @@
+<html>
+<head>
+<style>
+body  { background-color: lightyellow; font-family: Arial; }
+h1    { color: blue; }          /* element */
+.a    { color: green; }         /* class */
+#b    { font-size: 25px; }      /* id */
+*     { text-align: center; }   /* universal */
+</style>
+</head>
+<body>
+<h1>Element Selector</h1>
+<p class="a">Class Selector</p>
+<p id="b">ID Selector</p>
+</body>
+</html>

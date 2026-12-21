@@ -1,0 +1,13 @@
+<html>
+<body>
+<script>
+var a = Number(prompt("Enter a"));
+var b = Number(prompt("Enter b"));
+document.write("Add = " + (a+b) + "<br>");
+document.write("Sub = " + (a-b) + "<br>");
+document.write("Mul = " + (a*b) + "<br>");
+document.write("Div = " + (a/b) + "<br>");
+document.write("Mod = " + (a%b));
+</script>
+</body>
+</html>

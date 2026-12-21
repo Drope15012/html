@@ -1,0 +1,11 @@
+<html>
+<body>
+<script>
+var n = Number(prompt("Enter number"));
+var f = 1;
+for (var i = 1; i <= n; i++)
+f = f * i;
+document.write("Factorial = " + f);
+</script>
+</body>
+</html>

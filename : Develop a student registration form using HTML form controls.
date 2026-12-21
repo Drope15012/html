@@ -1,0 +1,17 @@
+<html>
+<body>
+<h2>Student Registration</h2>
+<form>
+Name: <input type="text"><br><br>
+Email: <input type="email"><br><br>
+Password: <input type="password"><br><br>
+Gender: <input type="radio" name="g">Male
+        <input type="radio" name="g">Female<br><br>
+Hobby: <input type="checkbox">Music
+       <input type="checkbox">Sports<br><br>
+Course: <select><option>BCA</option><option>BSc</option></select><br><br>
+Address: <textarea></textarea><br><br>
+<input type="submit"> <input type="reset">
+</form>
+</body>
+</html>

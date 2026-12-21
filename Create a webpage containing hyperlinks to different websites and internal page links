@@ -1,0 +1,12 @@
+<html>
+<body>
+<h2>External Links</h2>
+<a href="https://www.google.com">Google</a><br>
+<a href="https://www.wikipedia.org">Wikipedia</a>
+<h2>Internal Link</h2>
+<a href="#about">Go to About</a>
+<br><br>
+<h2 id="about">About</h2>
+<p>This is the About section.</p>
+</body>
+</html>

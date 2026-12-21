@@ -1,0 +1,16 @@
+<html>
+<head>
+<style>
+div {
+  width: 200px;
+  margin: 30px;
+  padding: 20px;
+  border: 5px solid blue;
+  background: lightgray;
+}
+</style>
+</head>
+<body>
+<div>Box Model: margin, border, padding, content</div>
+</body>
+</html>

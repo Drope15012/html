@@ -1,0 +1,9 @@
+<html>
+<body>
+<b>Bold</b><br>
+<i>Italic</i><br>
+<u>Underline</u><br>
+x<sup>2</sup> (superscript)<br>
+H<sub>2</sub>O (subscript)
+</body>
+</html>

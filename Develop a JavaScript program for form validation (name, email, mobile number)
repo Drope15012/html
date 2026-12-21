@@ -1,0 +1,21 @@
+<html>
+<body>
+Name: <input id="n"><br><br>
+Email: <input id="e"><br><br>
+Mobile: <input id="m"><br><br>
+<button onclick="check()">Submit</button>
+<p id="r"></p>
+<script>
+function check() {
+var n = document.getElementById("n").value;
+var e = document.getElementById("e").value;
+var m = document.getElementById("m").value;
+var msg = "Registration Successful";
+if (n == "") msg = "Enter name";
+else if (!e.includes("@") || !e.includes(".")) msg = "Invalid email";
+else if (m.length != 10 || isNaN(m)) msg = "Invalid mobile";
+document.getElementById("r").innerHTML = msg;
+}
+</script>
+</body>
+</html>

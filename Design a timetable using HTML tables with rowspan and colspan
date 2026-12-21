@@ -1,0 +1,10 @@
+<html>
+<body>
+<table border="1" cellpadding="8">
+<tr><th>Day</th><th>9-10</th><th>10-11</th><th>11-12</th></tr>
+<tr><td>Mon</td><td>HTML</td><td>CSS</td>
+    <td rowspan="2">Lunch</td></tr>
+<tr><td>Tue</td><td colspan="2">Lab</td></tr>
+</table>
+</body>
+</html>
